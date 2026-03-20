@@ -17,10 +17,14 @@
 }
 
 .visible {
+  overflow: visible;
+  margin-bottom: 50px;
 }
 
 .hidden {
+  overflow: hidden;
 }
 
 .auto {
+  overflow: auto;
 }

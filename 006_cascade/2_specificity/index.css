@@ -2,16 +2,21 @@
 /* 명시도: 태그(0,0,1) < 클래스(0,1,0) < 클래스+태그(0,1,1) < 아이디+태그(1,0,1) < 아이디+클래스(1,1,0) */
 
 p {
+  color: grey;
 }
 
 .text {
+  color: yellow;
 }
 
 p.highlight {
+  color: orange;
 }
 
 #content p {
+  color: red;
 }
 
 #content .text {
+  color: blue;
 }

@@ -1,11 +1,37 @@
 /* ========== 여기에 CSS를 작성하세요 ========== */
 
 /* 1. 전체 선택자 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 /* 2. input 공통 */
+input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
 
 /* 3. type="text", type="password" */
+input[type="text"],
+input[type="password"] {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
 
 /* 4. type="submit" */
-
+input[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
 /* 5. target="_blank" */
+a[target="_blank"] {
+  color: #2ec4b6;
+  text-decoration: underline;
+}

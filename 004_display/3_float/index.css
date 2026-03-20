@@ -1,9 +1,18 @@
 /* ========== 여기에 CSS를 작성하세요 ========== */
 
 .container {
+  background-color: #eee;
+  border: 2px solid #333;
+  padding: 10px;
+  overflow: hidden;
 }
 
 .image-box {
+  width: 100px;
+  height: 100px;
+  background-color: skyblue;
+  float: left;
+  margin-right: 20px;
 }
 
 .text-content {
@@ -11,4 +20,7 @@
 }
 
 .next-section {
+  background-color: #ffccbc;
+  padding: 20px;
+  margin-top: 20px;
 }

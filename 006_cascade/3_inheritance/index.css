@@ -2,16 +2,35 @@
 /* 상속되는 속성(color, font) vs 상속 안 되는 속성(border, padding) / inherit */
 
 .container {
+  color: #555;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  border: 5px solid orange;
+  padding: 30px;
 }
 
 span {
+  font-weight: bold;
+  color: inherit;
 }
 
 a {
+  display: block;
+  margin-top: 10px;
+  color: blue;
 }
 
 .force-inherit {
+  color: inherit;
+  text-decoration: none;
 }
 
 button {
+  display: block;
+  margin-top: 10px;
+  color: inherit;
+  text-decoration: none;
+  background-color: inherit;
+  border: none;
+  cursor: pointer;
 }
